@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>智慧城市交通 · 地铁客流</title>
+  <link rel="stylesheet" href="css/common.css" />
+  <script src="js/echarts.min.js"></script>
+  <script src="js/loadChinaMap.js"></script>
+  <style>
+    /* 地铁页：仅做尺寸 / 排布的局部覆盖，配色全部交给 common.css 设计系统 */
+    .mainbox {
+      flex-wrap: nowrap;
+    }
+
+    .panel .chart {
+      min-height: 260px;
+    }
+
+    #pie {
+      min-height: 220px;
+    }
+
+    #map {
+      min-height: 460px;
+    }
+
+    /* 三等列在 1200 以下变成两列 */
+    @media (max-width: 1200px) {
+      .mainbox {
+        flex-wrap: wrap;
+      }
+
+      .mainbox .column {
+        flex: 0 0 calc(50% - 14px);
+        min-width: 320px;
+      }
+
+      .mainbox .column:nth-child(2) {
+        flex: 0 0 100%;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .mainbox .column {
+        flex: 0 0 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="header">
+    <h1 class="title">智慧城市交通全域运行态势可视化指挥平台</h1>
+    <div class="nav">
+      <button class="nav-btn" onclick="location.href='index.html'">总览</button>
+      <button class="nav-btn" onclick="location.href='congestion.html'">拥堵</button>
+      <button class="nav-btn active">地铁</button>
+      <button class="nav-btn" onclick="location.href='migration.html'">迁徙</button>
+      <button class="nav-btn" onclick="location.href='prediction.html'">预测</button>
+    </div>
+    <div class="time" id="realTime"></div>
+  </header>
+
+  <section class="mainbox">
+    <div class="column">
+      <div class="panel">
+        <h2>地铁运营总览</h2>
+        <div class="index-info">
+          <div>
+            <div class="num" id="todayFlow">--万</div>
+            <div class="desc">全国实时客流</div>
+          </div>
+          <div>
+            <div class="num" id="totalLines">--</div>
+            <div class="desc">线路数</div>
+          </div>
+          <div>
+            <div class="num" id="peakFlow">--万</div>
+            <div class="desc">每日高峰客流</div>
+          </div>
+          <div>
+            <div class="num" id="punctuality">98.7%</div>
+            <div class="desc">准点率</div>
+          </div>
+        </div>
+      </div>
+      <div class="panel">
+        <h2>地铁客流时段趋势</h2>
+        <div class="chart" id="line"></div>
+      </div>
+    </div>
+
+    <div class="column">
+      <div class="panel">
+        <h2>地铁线路客流热力分布</h2>
+        <!-- 图例移动到地图上面 -->
+        <div class="map-legend">
+          <span><span class="legend-dot" style="background: #ff0066;"></span>高客流(>300万)</span>
+          <span><span class="legend-dot" style="background: #ff6600;"></span>中高客流(100-300万)</span>
+          <span><span class="legend-dot" style="background: #ffcc00;"></span>中等客流(30-100万)</span>
+          <span><span class="legend-dot" style="background: #44ff88;"></span>低客流(&lt;30万)</span>
+        </div>
+        <div class="chart" id="map"></div>
+        <div style="position: fixed; bottom: 10px; right: 10px; background: rgba(0,0,0,0.6); color: white; padding: 5px 10px; font-size: 12px; z-index: 9999; border-radius: 4px;">
+            地图底图：高德地图 API ｜ 审图号：GS(2025)5996 ｜ 数据来源：阿里云 DataV
+        </div>
+      </div>
+    </div>
+
+    <div class="column">
+      <div class="panel">
+        <h2>客流TOP10站点</h2>
+        <div class="chart" id="bar"></div>
+      </div>
+      <div class="panel">
+        <h2>换乘站客流占比</h2>
+        <div class="chart" id="pie"></div>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/metro.js"></script>
+</body>
+
+</html>

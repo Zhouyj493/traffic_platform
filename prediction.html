@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>预测预警</title>
+  <link rel="stylesheet" href="css/common.css">
+  <script src="js/echarts.min.js"></script>
+    <script src="js/loadChinaMap.js"></script>
+</head>
+
+<body>
+  <header class="header">
+    <h1 class="title">智慧城市交通全域运行态势可视化指挥平台</h1>
+    <div class="nav">
+      <button class="nav-btn" onclick="location.href='index.html'">总览</button>
+      <button class="nav-btn" onclick="location.href='congestion.html'">拥堵</button>
+      <button class="nav-btn" onclick="location.href='metro.html'">地铁</button>
+      <button class="nav-btn" onclick="location.href='migration.html'">迁徙</button>
+      <button class="nav-btn active">预测</button>
+    </div>
+    <div class="time" id="realTime"></div>
+  </header>
+
+  <section class="mainbox">
+    <div class="column">
+      <div class="panel">
+        <h2>预测预警总览</h2>
+        <div class="index-info">
+          <div>
+            <div class="num" id="warningCount">3</div>
+            <div class="desc">未来1h预警</div>
+          </div>
+          <div>
+            <div class="num" id="accuracy">92%</div>
+            <div class="desc">预测准确率</div>
+          </div>
+          <div>
+            <div class="num" id="congestionIndex">1.95</div>
+            <div class="desc">拥堵指数</div>
+          </div>
+          <div>
+            <div class="num" id="avgSpeed">20.3</div>
+            <div class="desc">平均车速</div>
+          </div>
+        </div>
+      </div>
+      <div class="panel">
+        <h2>拥堵预测趋势</h2>
+        <div class="chart" id="line"></div>
+      </div>
+    </div>
+
+    <div class="column">
+      <div class="panel">
+        <h2>未来1h拥堵预测热力</h2>
+        <div class="chart" id="map"></div>
+        <div style="position: fixed; bottom: 10px; right: 10px; background: rgba(0,0,0,0.6); color: white; padding: 5px 10px; font-size: 12px; z-index: 9999; border-radius: 4px;">
+            地图底图：高德地图 API ｜ 审图号：GS(2025)5996 ｜ 数据来源：阿里云 DataV
+        </div>
+      </div>
+    </div>
+
+    <div class="column">
+      <div class="panel">
+        <h2>预警路段TOP5</h2>
+        <div class="chart" id="bar"></div>
+      </div>
+      <div class="panel">
+        <h2>预警类型占比</h2>
+        <div class="chart" id="pie"></div>
+      </div>
+    </div>
+  </section>
+
+  <script src="js/prediction.js"></script>
+</body>
+
+</html>

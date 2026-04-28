@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>智慧城市交通 · 拥堵分析</title>
+  <link rel="stylesheet" href="css/common.css" />
+  <script src="js/echarts.min.js"></script>
+  <script src="js/loadChinaMap.js"></script>
+</head>
+
+<body>
+  <header class="header">
+    <h1 class="title">智慧城市交通全域运行态势可视化指挥平台</h1>
+    <div class="nav">
+      <button class="nav-btn" onclick="location.href='index.html'">总览</button>
+      <button class="nav-btn active">拥堵</button>
+      <button class="nav-btn" onclick="location.href='metro.html'">地铁</button>
+      <button class="nav-btn" onclick="location.href='migration.html'">迁徙</button>
+      <button class="nav-btn" onclick="location.href='prediction.html'">预测</button>
+    </div>
+    <div class="time" id="realTime"></div>
+  </header>
+
+  <section class="mainbox">
+    <div class="column">
+      <div class="panel">
+        <h2>拥堵核心指标</h2>
+        <div class="index-info">
+          <div>
+            <div class="num">1.82</div>
+            <div class="desc">高峰拥堵指数</div>
+          </div>
+          <div>
+            <div class="num">22.5</div>
+            <div class="desc">平均车速</div>
+          </div>
+          <div>
+            <div class="num">12.3%</div>
+            <div class="desc">拥堵占比</div>
+          </div>
+          <div>
+            <div class="num">45min</div>
+            <div class="desc">平均延误</div>
+          </div>
+        </div>
+      </div>
+      <div class="panel">
+        <h2>早晚高峰拥堵对比</h2>
+        <div class="chart" id="line"></div>
+      </div>
+    </div>
+
+    <div class="column">
+      <div class="panel">
+        <h2>全国城市拥堵指数</h2>
+        <div class="chart" id="map"></div>
+        <div style="position: fixed; bottom: 10px; right: 10px; background: rgba(0,0,0,0.6); color: white; padding: 5px 10px; font-size: 12px; z-index: 9999; border-radius: 4px;">
+            地图底图：高德地图 API ｜ 审图号：GS(2025)5996 ｜ 数据来源：阿里云 DataV
+        </div>
+      </div>
+    </div>
+
+    <div class="column">
+      <div class="panel">
+        <h2>拥堵时段分布</h2>
+        <div class="chart" id="bar"></div>
+      </div>
+      <div class="panel">
+        <h2>拥堵原因占比</h2>
+        <div class="chart" id="pie"></div>
+      </div>
+    </div>
+  </section>
+
+  <script type="module" src="js/congestion.js"></script>
+</body>
+
+</html>

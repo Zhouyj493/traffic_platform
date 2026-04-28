@@ -1,0 +1,790 @@
+{
+  "timestamp": "2026-04-28T23:58:59.883784",
+  "warning_count": 1,
+  "accuracy": 80,
+  "congestion_index": 1.17,
+  "avg_speed": 33.8,
+  "predicted_trend": [
+    0.88,
+    0.89,
+    0.91,
+    0.93,
+    0.97,
+    1.02,
+    1.07,
+    1.11,
+    1.15,
+    1.16,
+    1.17,
+    1.16,
+    1.16
+  ],
+  "top_roads": [
+    {
+      "name": "人民路",
+      "index": 58
+    },
+    {
+      "name": "中山路",
+      "index": 57
+    },
+    {
+      "name": "解放路",
+      "index": 55
+    },
+    {
+      "name": "世纪大道",
+      "index": 52
+    },
+    {
+      "name": "建设路",
+      "index": 51
+    }
+  ],
+  "warning_types": [
+    {
+      "type": "拥堵预警",
+      "ratio": 38
+    },
+    {
+      "type": "事故预警",
+      "ratio": 28
+    },
+    {
+      "type": "设备故障预警",
+      "ratio": 16
+    },
+    {
+      "type": "天气预警",
+      "ratio": 12
+    },
+    {
+      "type": "交通管制预警",
+      "ratio": 6
+    }
+  ],
+  "cities": [
+    {
+      "name": "北京",
+      "value": 61,
+      "trend": "→平稳",
+      "alert": "蓝色预警"
+    },
+    {
+      "name": "上海",
+      "value": 61,
+      "trend": "↓下降",
+      "alert": "蓝色预警"
+    },
+    {
+      "name": "深圳",
+      "value": 59,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "南京",
+      "value": 51,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "佛山",
+      "value": 51,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "广州",
+      "value": 50,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "东莞",
+      "value": 50,
+      "trend": "↓下降",
+      "alert": "无预警"
+    },
+    {
+      "name": "成都",
+      "value": 50,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "西安",
+      "value": 49,
+      "trend": "↓下降",
+      "alert": "无预警"
+    },
+    {
+      "name": "香港",
+      "value": 49,
+      "trend": "↓下降",
+      "alert": "无预警"
+    },
+    {
+      "name": "天津",
+      "value": 48,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "杭州",
+      "value": 46,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "济南",
+      "value": 46,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "武汉",
+      "value": 46,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "重庆",
+      "value": 45,
+      "trend": "↓下降",
+      "alert": "无预警"
+    },
+    {
+      "name": "郑州",
+      "value": 45,
+      "trend": "↓下降",
+      "alert": "无预警"
+    },
+    {
+      "name": "大连",
+      "value": 43,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "苏州",
+      "value": 43,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "厦门",
+      "value": 43,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "江门",
+      "value": 43,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "石家庄",
+      "value": 42,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "宁波",
+      "value": 42,
+      "trend": "↓下降",
+      "alert": "无预警"
+    },
+    {
+      "name": "合肥",
+      "value": 42,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "长沙",
+      "value": 42,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "咸阳",
+      "value": 42,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "嘉兴",
+      "value": 41,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "南昌",
+      "value": 41,
+      "trend": "↓下降",
+      "alert": "无预警"
+    },
+    {
+      "name": "襄阳",
+      "value": 41,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "珠海",
+      "value": 41,
+      "trend": "↓下降",
+      "alert": "无预警"
+    },
+    {
+      "name": "绵阳",
+      "value": 41,
+      "trend": "↓下降",
+      "alert": "无预警"
+    },
+    {
+      "name": "宝鸡",
+      "value": 41,
+      "trend": "↓下降",
+      "alert": "无预警"
+    },
+    {
+      "name": "渭南",
+      "value": 41,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "澳门",
+      "value": 41,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "唐山",
+      "value": 40,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "福州",
+      "value": 40,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "泉州",
+      "value": 40,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "青岛",
+      "value": 40,
+      "trend": "↓下降",
+      "alert": "无预警"
+    },
+    {
+      "name": "潍坊",
+      "value": 40,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "威海",
+      "value": 40,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "昆明",
+      "value": 40,
+      "trend": "↓下降",
+      "alert": "无预警"
+    },
+    {
+      "name": "邯郸",
+      "value": 39,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "大同",
+      "value": 39,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "沈阳",
+      "value": 39,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "哈尔滨",
+      "value": 39,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "蚌埠",
+      "value": 39,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "淄博",
+      "value": 39,
+      "trend": "↓下降",
+      "alert": "无预警"
+    },
+    {
+      "name": "南阳",
+      "value": 39,
+      "trend": "↓下降",
+      "alert": "无预警"
+    },
+    {
+      "name": "惠州",
+      "value": 39,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "台北",
+      "value": 39,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "保定",
+      "value": 38,
+      "trend": "↓下降",
+      "alert": "无预警"
+    },
+    {
+      "name": "呼和浩特",
+      "value": 38,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "无锡",
+      "value": 38,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "温州",
+      "value": 38,
+      "trend": "↓下降",
+      "alert": "无预警"
+    },
+    {
+      "name": "新乡",
+      "value": 38,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "湘潭",
+      "value": 38,
+      "trend": "↓下降",
+      "alert": "无预警"
+    },
+    {
+      "name": "中山",
+      "value": 38,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "德阳",
+      "value": 38,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "太原",
+      "value": 37,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "南通",
+      "value": 37,
+      "trend": "↓下降",
+      "alert": "无预警"
+    },
+    {
+      "name": "扬州",
+      "value": 37,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "烟台",
+      "value": 37,
+      "trend": "↓下降",
+      "alert": "无预警"
+    },
+    {
+      "name": "洛阳",
+      "value": 37,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "衡阳",
+      "value": 37,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "海口",
+      "value": 37,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "贵阳",
+      "value": 37,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "包头",
+      "value": 36,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "鞍山",
+      "value": 36,
+      "trend": "↓下降",
+      "alert": "无预警"
+    },
+    {
+      "name": "金华",
+      "value": 36,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "台州",
+      "value": 36,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "芜湖",
+      "value": 36,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "九江",
+      "value": 36,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "株洲",
+      "value": 36,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "宜宾",
+      "value": 36,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "乌鲁木齐",
+      "value": 36,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "齐齐哈尔",
+      "value": 35,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "漳州",
+      "value": 35,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "柳州",
+      "value": 35,
+      "trend": "↓下降",
+      "alert": "无预警"
+    },
+    {
+      "name": "遵义",
+      "value": 35,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "大理",
+      "value": 35,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "兰州",
+      "value": 35,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "长春",
+      "value": 34,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "常州",
+      "value": 34,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "绍兴",
+      "value": 34,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "宜昌",
+      "value": 34,
+      "trend": "↓下降",
+      "alert": "无预警"
+    },
+    {
+      "name": "南宁",
+      "value": 34,
+      "trend": "↓下降",
+      "alert": "无预警"
+    },
+    {
+      "name": "天水",
+      "value": 34,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "克拉玛依",
+      "value": 34,
+      "trend": "↓下降",
+      "alert": "无预警"
+    },
+    {
+      "name": "长治",
+      "value": 33,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "吉林",
+      "value": 33,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "三亚",
+      "value": 33,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "安庆",
+      "value": 32,
+      "trend": "↓下降",
+      "alert": "无预警"
+    },
+    {
+      "name": "荆州",
+      "value": 32,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "西宁",
+      "value": 32,
+      "trend": "↓下降",
+      "alert": "无预警"
+    },
+    {
+      "name": "赣州",
+      "value": 31,
+      "trend": "↓下降",
+      "alert": "无预警"
+    },
+    {
+      "name": "桂林",
+      "value": 31,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "银川",
+      "value": 31,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "大庆",
+      "value": 30,
+      "trend": "→平稳",
+      "alert": "无预警"
+    },
+    {
+      "name": "拉萨",
+      "value": 30,
+      "trend": "→平稳",
+      "alert": "无预警"
+    }
+  ],
+  "province_heatmap": [
+    {
+      "name": "北京",
+      "value": 61
+    },
+    {
+      "name": "上海",
+      "value": 61
+    },
+    {
+      "name": "广东",
+      "value": 52
+    },
+    {
+      "name": "江苏",
+      "value": 41
+    },
+    {
+      "name": "四川",
+      "value": 50
+    },
+    {
+      "name": "陕西",
+      "value": 49
+    },
+    {
+      "name": "香港",
+      "value": 49
+    },
+    {
+      "name": "天津",
+      "value": 48
+    },
+    {
+      "name": "浙江",
+      "value": 40
+    },
+    {
+      "name": "山东",
+      "value": 43
+    },
+    {
+      "name": "湖北",
+      "value": 46
+    },
+    {
+      "name": "重庆",
+      "value": 45
+    },
+    {
+      "name": "河南",
+      "value": 45
+    },
+    {
+      "name": "河北",
+      "value": 42
+    },
+    {
+      "name": "安徽",
+      "value": 42
+    },
+    {
+      "name": "湖南",
+      "value": 42
+    },
+    {
+      "name": "江西",
+      "value": 41
+    },
+    {
+      "name": "澳门",
+      "value": 41
+    },
+    {
+      "name": "福建",
+      "value": 40
+    },
+    {
+      "name": "云南",
+      "value": 40
+    },
+    {
+      "name": "辽宁",
+      "value": 39
+    },
+    {
+      "name": "黑龙江",
+      "value": 39
+    },
+    {
+      "name": "内蒙古",
+      "value": 38
+    },
+    {
+      "name": "山西",
+      "value": 37
+    },
+    {
+      "name": "海南",
+      "value": 37
+    },
+    {
+      "name": "贵州",
+      "value": 37
+    },
+    {
+      "name": "新疆",
+      "value": 36
+    },
+    {
+      "name": "甘肃",
+      "value": 35
+    },
+    {
+      "name": "吉林",
+      "value": 34
+    },
+    {
+      "name": "广西",
+      "value": 34
+    },
+    {
+      "name": "青海",
+      "value": 32
+    },
+    {
+      "name": "宁夏",
+      "value": 31
+    },
+    {
+      "name": "西藏",
+      "value": 30
+    }
+  ]
+}

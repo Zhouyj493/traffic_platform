@@ -1,0 +1,125 @@
+{
+  "timestamp": "2026-04-24T11:27:21.595434",
+  "rank": [
+    {
+      "rank": 1,
+      "city": "乌鲁木齐",
+      "congestion": 85,
+      "avgSpeed": 36
+    },
+    {
+      "rank": 2,
+      "city": "呼和浩特",
+      "congestion": 83,
+      "avgSpeed": 33
+    },
+    {
+      "rank": 3,
+      "city": "重庆",
+      "congestion": 82,
+      "avgSpeed": 39
+    },
+    {
+      "rank": 4,
+      "city": "兰州",
+      "congestion": 82,
+      "avgSpeed": 45
+    },
+    {
+      "rank": 5,
+      "city": "银川",
+      "congestion": 82,
+      "avgSpeed": 37
+    },
+    {
+      "rank": 6,
+      "city": "南京",
+      "congestion": 81,
+      "avgSpeed": 38
+    },
+    {
+      "rank": 7,
+      "city": "苏州",
+      "congestion": 80,
+      "avgSpeed": 41
+    },
+    {
+      "rank": 8,
+      "city": "昆明",
+      "congestion": 80,
+      "avgSpeed": 35
+    },
+    {
+      "rank": 9,
+      "city": "北京",
+      "congestion": 79,
+      "avgSpeed": 30
+    },
+    {
+      "rank": 10,
+      "city": "青岛",
+      "congestion": 79,
+      "avgSpeed": 35
+    },
+    {
+      "rank": 11,
+      "city": "太原",
+      "congestion": 78,
+      "avgSpeed": 30
+    },
+    {
+      "rank": 12,
+      "city": "香港",
+      "congestion": 77,
+      "avgSpeed": 39
+    },
+    {
+      "rank": 13,
+      "city": "沈阳",
+      "congestion": 75,
+      "avgSpeed": 37
+    },
+    {
+      "rank": 14,
+      "city": "长春",
+      "congestion": 75,
+      "avgSpeed": 41
+    },
+    {
+      "rank": 15,
+      "city": "南宁",
+      "congestion": 71,
+      "avgSpeed": 43
+    },
+    {
+      "rank": 16,
+      "city": "深圳",
+      "congestion": 70,
+      "avgSpeed": 31
+    },
+    {
+      "rank": 17,
+      "city": "澳门",
+      "congestion": 70,
+      "avgSpeed": 34
+    },
+    {
+      "rank": 18,
+      "city": "武汉",
+      "congestion": 68,
+      "avgSpeed": 42
+    },
+    {
+      "rank": 19,
+      "city": "长沙",
+      "congestion": 67,
+      "avgSpeed": 32
+    },
+    {
+      "rank": 20,
+      "city": "济南",
+      "congestion": 63,
+      "avgSpeed": 32
+    }
+  ]
+}
